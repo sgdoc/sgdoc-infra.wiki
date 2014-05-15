@@ -1,0 +1,4 @@
+[[CentOs-6.4]]
+[[Postgresql]]
+[[Zend-server-ce]]
+[[ImageMagick]]
