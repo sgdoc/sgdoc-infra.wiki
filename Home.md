@@ -1,4 +1,3 @@
-* [[Xebium]]
 * [[Centos]] 
 * [[Debian]]
 * [[Suse]]
