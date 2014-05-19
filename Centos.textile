@@ -2,3 +2,4 @@
 [[Postgresql]]
 [[Zend-server-ce]]
 [[ImageMagick]]
+[[Xebium]]
