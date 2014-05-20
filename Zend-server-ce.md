@@ -28,13 +28,13 @@ gpgcheck=0
 
 ## Instale o zend-server-ce com php 5.3 
 
-* Digite o comando
+> * Digite o comando
 
 <pre>
 yum install zend-server-ce-php-5.3
 </pre>
 
-* * Saida do comando:
+> * * * Saida do comando:
 
 <pre>
 Installed:
@@ -82,16 +82,16 @@ Complete!
 </pre>
 
 ##  Instale codigo fonte do php5,3
+
 <pre>
 yum install php-5.3-source-zend-server
 </pre>
-> > Saída
-<pre>
-…
 
+> *  Saída
+
+<pre>
 Installed:
   php-5.3-source-zend-server.noarch 0:5.3.14-3
-
 Complete!
 </pre>
 
@@ -99,6 +99,7 @@ Complete!
 
 > * Digite o endereço “http://[server url or IP address]:10081” no navegador de sua preferencia.
 > * Aceite o termo. E clique em Next.
+
 <pre>
 !https://projeto.sgdoc.icmbio.gov.br/attachments/download/3571/03-1.2.png!
 </pre>
