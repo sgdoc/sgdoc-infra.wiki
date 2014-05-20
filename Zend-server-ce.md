@@ -34,6 +34,7 @@ yum install zend-server-ce-php-5.3
 </pre>
 
 * * Saida do comando:
+
 <pre>
 Installed:
   zend-server-ce-php-5.3.noarch 0:5.6.0-356
