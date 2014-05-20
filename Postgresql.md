@@ -1,19 +1,21 @@
-h1. Postgresql
+# Postgresql
 
 
-h2. Pré-requisitos
+## Pré-requisitos
+
 * Sistema Operacional Linux CentOs já Instalado
 * Acesso a internet 
 
-h2. Instalação do banco de dados Postgresql
+## Instalação do banco de dados Postgresql
 
-h2. Instalando as dependências
+## Instalando as dependências
+
 > Em sua instalação padrão o Postgres necessita de alguns pacotes, que são:
 * > zlib-devel 
 * > gcc 
 * > readline-devel 
  
-h2. Instalação das dependências acima, basta utilizar o comando a seguir:
+## Instalação das dependências acima, basta utilizar o comando a seguir:
 
 <pre>
 # yum install zlib-devel gcc readline-devel
@@ -23,9 +25,9 @@ h2. Instalação das dependências acima, basta utilizar o comando a seguir:
 
 * Infomar “yes” (y) em todas as etapas em que for questionado.
 
-h2. Compilando o PostgreSQL
+## Compilando o PostgreSQL
 
-h3. O primeiro passo é construirmos uma estrutura de pastas para jogarmos nossos arquivos do Postgres e armazenarmos nosso banco de dados. O que eu costumo fazer é criar a seguinte estrutura inicial:
+### O primeiro passo é construirmos uma estrutura de pastas para jogarmos nossos arquivos do Postgres e armazenarmos nosso banco de dados. O que eu costumo fazer é criar a seguinte estrutura inicial:
 
 <pre>
 /usr/local/pgsql - Diretório raiz para o PostgreSQL;
@@ -33,21 +35,21 @@ h3. O primeiro passo é construirmos uma estrutura de pastas para jogarmos nosso
 /usr/local/pgsql/install - Diretórios com os arquivos de instalação;
 </pre>
 
-* Para criar esta estrutura basta executar:
+> * Para criar esta estrutura basta executar:
 
 <pre>
 # mkdir /usr/local/pgsql /usr/local/pgsql/data /usr/local/pgsql/install
 </pre>
 
-> O comando "mkdir" irá criar as pastas que estão separadas por espaço.
+> * O comando "mkdir" irá criar as pastas que estão separadas por espaço.
 
-h3. Necessitamos dos arquivos do PostgreSQL para fazermos sua instalação e faremo o seguinte:
+### Necessitamos dos arquivos do PostgreSQL para fazermos sua instalação e faremo o seguinte:
 
 <pre>
 # cd /usr/local/pgsql/install
 </pre>
 
-h2. Para entrarmos no diretório que conterá os arquivos de instalação:
+## Para entrarmos no diretório que conterá os arquivos de instalação:
 
 <pre>
 # wget http://ftp.postgresql.org/pub/source/v9.2.4/postgresql-9.2.4.tar.bz2
@@ -55,7 +57,7 @@ h2. Para entrarmos no diretório que conterá os arquivos de instalação:
 
 O comando acima irá iniciar o download do código fonte do PostgreSQL. 
 
-h3. Após a conclusão deveremos utilizar o comando tar:
+### Após a conclusão deveremos utilizar o comando tar:
 
 <pre>
 # tar -xjvf postgresql-9.2.4.tar.bz2
@@ -70,7 +72,7 @@ h3. Após a conclusão deveremos utilizar o comando tar:
 
 > > Após a descompactação uma nova pasta será criada, com o nome "postgresql-9.2.4". O comando acima fará com que entremos nela.
 
-h2. Agora iremos iniciar a instalação propriamente dita do PostgreSQL
+### Agora iremos iniciar a instalação propriamente dita do PostgreSQL
 <pre>
 # ./configure
 # make
@@ -83,7 +85,7 @@ h2. Agora iremos iniciar a instalação propriamente dita do PostgreSQL
 > > Neste ponto o PostgreSQL já está instalado, mas ainda não está pronto para funcionar. Vamos dar continuidade com a instalação do PostGIS e depois voltaremos ao PostgreSQL.
 > > Procedimentos Pós-instalação
 
-h3. Criando o usuário postgres
+### Criando o usuário postgres
 
 * O primeiro procedimento pós-instalação é criar um usuário com nome de "postgres". Alguns tutoriais ensinam a criar este usuário em outro momento da instalação, mas eu prefiro fazer tudo como root e só no final dar as permissões necessárias para o postgres. Este passo exige apenas o comando abaixo:
 
@@ -92,7 +94,7 @@ h3. Criando o usuário postgres
 </pre>
 
 > Basta preencher o que é pedido. A senha, por se tratar de uma VM de teste, também será 'postgres'.
-h3. Configurando as permissões para o postgres
+### Configurando as permissões para o postgres
 
 > Nesta etapa faremos duas coisas. Entrar no diretório pgsql e setar o postgres como dono de todos os arquivos e pastas contidos neste diretório: 
 <pre>
@@ -100,16 +102,16 @@ h3. Configurando as permissões para o postgres
 # chown postgres ./ -R
 </pre>
 
-h2. Deste ponto em diante, deveremos executar os comando do PostgreSQL como usuário postgres.
+## Deste ponto em diante, deveremos executar os comando do PostgreSQL como usuário postgres.
 
-h3. Criando um agrupamento de banco de dados (cluster)
+### Criando um agrupamento de banco de dados (cluster)
 > Neste passo iremos criar a estrutura física para armazenamento da base de dados com os seguintes comandos:
 
 <pre>
 # su postgres
 
 </pre>
-h3. Aqui trocamos de usuário. Agora estamos trabalhando como usuário postgres.
+### Aqui trocamos de usuário. Agora estamos trabalhando como usuário postgres.
  
 <pre>
 $ cd /usr/local/pgsql/bin
@@ -120,7 +122,7 @@ exit
 
 > > Nos comandos acima entramos no diretório dos binários do PostgreSQL e inicializamos um cluster de banco de dados em /usr/local/pgsql/data. Repare a troca do # pelo $, indicando que os comando subsequentes não são dados em modo super usuário (root) e sim pelo usuário postgres, neste caso.
 
-h3. Configurando o PostgreSQL para iniciar junto com o sistema
+### Configurando o PostgreSQL para iniciar junto com o sistema
 > Realizamos a copia do script de iniciação automatica para o diretorio init.d. Esta operação devera ser realizada como usuário root.
 
 <pre>
@@ -130,9 +132,10 @@ cd /etc/init.d/
 ./postgresql start
 </pre>
 
-h3. Copia arquivo de inicialização para a pasta /etc/init.d com o nome de postgresql.
+### Copia arquivo de inicialização para a pasta /etc/init.d com o nome de postgresql.
 
-h3. Depois é só avisar para o sistema que existe um novo serviço:
+### Depois é só avisar para o sistema que existe um novo serviço:
+
 <pre>
 #update-rc.d -f postgresql defaults
 </pre>
