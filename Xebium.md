@@ -1,53 +1,52 @@
-Pre-requisito.
- 1  Java 1.7.0 openjdk
- 1.1  Instalação dos pacotes requiridos:
+# Xebium
 
+## Pre-requisito.
+* Java 1.7.0 openjdk
+* Instalação dos pacotes requiridos:
 
 http://blog.vinvalentine.com/2013/02/run-xebium-headless/?utm_source=rss&utm_medium=rss&utm_campaign=run-xebium-headless&utm_source=twitterfeed&utm_medium=twitter&utm_term=software+testing
 
-
 xfonts-scalable  (nao achei no centos)
 
-
 download Xebium, see here http://xebia.github.com/Xebium/ etc like so:
-git clone git://github.com/xebia/Xebium
-cd ~/Xebium && nohup ./run.sh > run.log & Xvfb :1 -screen 0 1024x768x16 -nolisten inet6 & export DISPLAY=localhost:1.0
-mojo-maven2-archetypes
+`git clone git://github.com/xebia/Xebium`
+`cd ~/Xebium && nohup ./run.sh > run.log & Xvfb :1 -screen 0 1024x768x16 -nolisten inet6 & export DISPLAY=localhost:1.0`
+
+`mojo-maven2-archetypes`
 
 Por favor, esteja ciente de que Xebium tem dependências fixas em versões específicas do Selênio e FitNesse. A versão estável atual Xebium 0,10 depende Selenium 2.29.0, que funciona com as versões do Firefox até 18.0.x. 
 
- yum install jpackage-utils
+` yum install jpackage-utils`
+` mvn -Pfitnesse test`
 
- mvn -Pfitnesse test
+### Firefox versao 10
 
- 2  Firefox versao 10
-yum install firefox
+`yum install firefox`
 
- 3  Windows TrueType Fonts 
-wget http://www.my-guides.net/en/images/stories/fedora12/msttcore-fonts-2.0-3.noarch.rpm
-rpm -Uvh msttcore-fonts-2.0-3.noarch.rpm
+### Windows TrueType Fonts
+`wget http://www.my-guides.net/en/images/stories/fedora12/msttcore-fonts-2.0-3.noarch.rpm`
+`rpm -Uvh msttcore-fonts-2.0-3.noarch.rpm`
 
- 4  Xorg-x11 
-yum install xorg-x11-fonts-base xorg-x11-fonts-misc xorg-x11-font-utils xorg-x11-fonts-Type1 xorg-x11-apps xorg-x11-fonts-100dpi.noarch xorg-x11-fonts-75dpi.noarch xorg-x11-fonts-cyrillic.noarch   xorg-x11-server-Xvfb gtk2-engines-devel
+### Xorg-x11 
+`yum install xorg-x11-fonts-base xorg-x11-fonts-misc xorg-x11-font-utils xorg-x11-fonts-Type1 xorg-x11-apps xorg-x11-fonts-100dpi.noarch xorg-x11-fonts-75dpi.noarch xorg-x11-fonts-cyrillic.noarch   xorg-x11-server-Xvfb gtk2-engines-devel`
 
+## maven 3.1.0 
 
- 5  Atualizar para o maven 3.1.0 
+### Download e instalação
 
-Instalei o maven 3.1.0
+`wget http://ftp.unicamp.br/pub/apache/maven/maven-3/3.1.0/binaries/apache-maven-3.1.0-bin.tar.gz`
 
-wget http://ftp.unicamp.br/pub/apache/maven/maven-3/3.1.0/binaries/apache-maven-3.1.0-bin.tar.gz
+`tar -vzxf apache-maven-3.1.0-bin.tar.gz`
 
-tar -vzxf apache-maven-3.1.0-bin.tar.gz
+`mv apache-maven-3.1.0 /usr/local/`
 
-mv apache-maven-3.1.0 /usr/local/
-
-export  PATH=/usr/local/apache-maven-3.1.0/bin/:$PATH
+`export  PATH=/usr/local/apache-maven-3.1.0/bin/:$PATH`
 
 
- 5.1  Verificando versão do maven
-mvn -v
+###  Verificando versão do maven
+`mvn -v`
 
- 5.2  Levantar servico
+###  5.2  Levantar servico
 xum install  git-core
 
  6  Xebium:
