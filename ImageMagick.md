@@ -27,9 +27,9 @@
 
 * Saída
 
-`ImageMagick is configured as follows. Please verify that this`
-`configuration`
-`matches your expectations.`
+`ImageMagick is configured as follows. Please verify that this`\
+`configuration`\
+`matches your expectations.`\
 
 `Host system type: i686-pc-linux-gnu`
 `Build system type: i686-pc-linux-gnu`
