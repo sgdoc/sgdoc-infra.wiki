@@ -29,7 +29,8 @@ Instalação do CentOs 6.4@
 
 ### Espere. Isso pode levar algum tempo, dependendo da sua conexão de Internet e o servidor.
 
-### Siga os passos\
+### Siga os passos 
+
  11.1 INFORME O NOME DA MAQUINA\
  11.2 Localização \
  11.3 Informe uma senha para o usuário root\
