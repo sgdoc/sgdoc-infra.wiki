@@ -26,7 +26,8 @@ enabled=1
 gpgcheck=0
 </pre>
 
-h3.  Instale o zend-server-ce com php 5.3 
+## Instale o zend-server-ce com php 5.3 
+
 * Digite o comando
 
 <pre>
@@ -80,7 +81,7 @@ Complete!
 
 </pre>
 
-h3. Instale codigo fonte do php5,3
+##  Instale codigo fonte do php5,3
 <pre>
 yum install php-5.3-source-zend-server
 </pre>
@@ -94,7 +95,7 @@ Installed:
 Complete!
 </pre>
 
-h3. Acesse área administrativa do ZendServer CE pela primeira vez.
+## Acesse área administrativa do ZendServer CE pela primeira vez.
 
 > * Digite o endereço “http://[server url or IP address]:10081” no navegador de sua preferencia.
 > * Aceite o termo. E clique em Next.
