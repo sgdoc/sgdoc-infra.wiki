@@ -46,18 +46,11 @@ Por favor, esteja ciente de que Xebium tem dependências fixas em versões espec
 ###  Verificando versão do maven
 `mvn -v`
 
-###  5.2  Levantar servico
-xum install  git-core
-
- 6  Xebium:
- git clone git://github.com/xebia/Xebium
-
-tar -vzxf
+###  Levantar servico
 
 cd Xebium
 
-mvn -Pfitnesse test
-nohup ./run.sh > run.log Xvfb :1 -screen 0 1024x768x16 -nolisten inet6  export DISPLAY=localhost:1.0
+`mvn -Pfitnesse test nohup ./run.sh > run.log Xvfb :1 -screen 0 1024x768x16 -nolisten inet6  export DISPLAY=localhost:1.0`
 
 https://github.com/xebia/Xebium/releases/tag/xebium-0.10
 
