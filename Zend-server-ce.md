@@ -100,25 +100,21 @@ Complete!
 > * Digite o endereço “http://[server url or IP address]:10081” no navegador de sua preferencia.
 
 > * Aceite o termo. E clique em Next.
-
 <pre>
 !https://projeto.sgdoc.icmbio.gov.br/attachments/download/3571/03-1.2.png!
 </pre>
 
 > * Informe uma senha que será requerida toda vez que for solicitada a área de administração do zend server CE. Para este manual adotaremos a senha 123456. Clique em “Next”.
-
 <pre>
 !https://projeto.sgdoc.icmbio.gov.br/attachments/download/3573/03-4-3.png!
 </pre>
 
 > * Clique em “Finish”.
-
 <pre>
 !https://projeto.sgdoc.icmbio.gov.br/attachments/download/3572/03-4-4.png!
 </pre>
 
 > * Tela administração
-
 <pre>
 !!
 </pre>
