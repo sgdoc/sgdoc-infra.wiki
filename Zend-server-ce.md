@@ -111,7 +111,7 @@ Complete!
 
 > * Clique em “Finish”.
 <pre>
-!https://projeto.sgdoc.icmbio.gov.br/attachments/download/3572/03-4-4.png!
+![](https://projeto.sgdoc.icmbio.gov.br/attachments/download/3572/03-4-4.png)
 </pre>
 
 > * Tela administração
