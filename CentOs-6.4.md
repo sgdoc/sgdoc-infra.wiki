@@ -1,8 +1,6 @@
-# CentOs
-======
+# CentOs 6.4
 
 ## Instalação do Sistema Operacional.
-----------------------------------
 
 @ Este manual adotou em utilizar o NetInstall, uma imagem de boot com
 apenas 7 MB para instalação via rede, onde o instalador baixa os pacotes
@@ -11,7 +9,7 @@ Instalação do CentOs 6.4@
 
 ### Download da imagem do CentOs 6.4 NetInstall
 
-     http://mirror.globo.com/centos/6.4/isos/i386/CentOS-6.4-i386-netinstall.iso
+`     http://mirror.globo.com/centos/6.4/isos/i386/CentOS-6.4-i386-netinstall.iso`
 
 ### Reinicio o computador realizando o boot através da imagem do netinstall.
 
