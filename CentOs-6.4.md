@@ -1,7 +1,7 @@
-CentOs
+# CentOs
 ======
 
-Instalação do Sistema Operacional.
+## Instalação do Sistema Operacional.
 ----------------------------------
 
 @ Este manual adotou em utilizar o NetInstall, uma imagem de boot com
