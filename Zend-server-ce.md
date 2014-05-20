@@ -98,6 +98,7 @@ Complete!
 ## Acesse área administrativa do ZendServer CE pela primeira vez.
 
 > * Digite o endereço “http://[server url or IP address]:10081” no navegador de sua preferencia.
+
 > * Aceite o termo. E clique em Next.
 
 <pre>
