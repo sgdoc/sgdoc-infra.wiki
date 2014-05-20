@@ -1,8 +1,8 @@
-h1. Zend-server-ce
+# Zend-server-ce
 
-h2. Instalação do Zend-server-ce
+## Instalação do Zend-server-ce
 
-h3. Adicione o repositorio da zend
+### Adicione o repositorio da zend
 
 > * Edite o arquivo “vi /etc/yum.repos/zend.repo”.
 
