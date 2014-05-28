@@ -1,4 +1,4 @@
-[[Postgresql]]
-[[Zend-server]]
-[[ImageMagick]]
-[[Xebium]]
+* [[Postgresql]]
+* [[Zend-server]]
+* [[ImageMagick]]
+* [[Xebium]]
