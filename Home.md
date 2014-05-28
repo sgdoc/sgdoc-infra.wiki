@@ -1,4 +1,4 @@
 * [[Centos]] 
-* [[Ubunto]]
+* [[Ubuntu]]
 * [[Debian]]
 * [[Suse]]
