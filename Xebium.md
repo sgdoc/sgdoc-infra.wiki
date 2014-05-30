@@ -34,7 +34,7 @@ Por favor, esteja ciente de que Xebium tem dependências fixas em versões espec
 
 ### Download e instalação
 
-`wget http://ftp.unicamp.br/pub/apache/maven/maven-3/3.1.0/binaries/apache-maven-3.1.0-bin.tar.gz`
+`wget http://ftp.unicamp.br/pub/apache/maven/maven-3/3.2.1/binaries/apache-maven-3.2.1-bin.tar.gz`
 
 `tar -vzxf apache-maven-3.1.0-bin.tar.gz`
 
