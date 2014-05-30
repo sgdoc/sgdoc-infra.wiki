@@ -46,9 +46,9 @@ Por favor, esteja ciente de que Xebium tem dependências fixas em versões espec
 ###  Verificando versão do maven
 `mvn -v`
 
-###  Levantar servico
+##  Levantar servico
 
-## iniciando serviço X11
+### iniciando serviço X11
 `path/to/xvfb_intall/Xvfb :1 -screen 0 1024x768x16`
 `export DISPLAY=:1`
 
