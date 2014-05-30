@@ -10,7 +10,7 @@ xfonts-scalable  (nao achei no centos)
 
 download Xebium, see here http://xebia.github.com/Xebium/ etc like so:
 `git clone git://github.com/xebia/Xebium`
-`cd ~/Xebium && nohup ./run.sh > run.log & Xvfb :1 -screen 0 1024x768x16 -nolisten inet6 & export DISPLAY=localhost:1.0`
+`cd ~/Xebium && nohup ./run.sh > run.log & Xvfb :1 -screen 0 1024x768x16 -nolisten inet6 & export DISPLAY=:1`
 
 `mojo-maven2-archetypes`
 
@@ -49,11 +49,13 @@ Por favor, esteja ciente de que Xebium tem dependências fixas em versões espec
 ##  Levantar servico
 
 ### iniciando serviço X11
+
 `path/to/xvfb_intall/Xvfb :1 -screen 0 1024x768x16`
 `export DISPLAY=:1`
 
-cd Xebium
+### iniciando Xebium
 
+`cd path/to/xebium_extract`
 `./run.sh > run.log`
 
 https://github.com/xebia/Xebium/releases/tag/xebium-0.10
