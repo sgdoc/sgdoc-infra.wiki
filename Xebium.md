@@ -48,9 +48,13 @@ Por favor, esteja ciente de que Xebium tem dependências fixas em versões espec
 
 ###  Levantar servico
 
+## iniciando serviço X11
+`path/to/xvfb_intall/Xvfb :1 -screen 0 1024x768x16`
+`export DISPLAY=:1`
+
 cd Xebium
 
-`export DISPLAY=:1 && nohup ./run.sh > run.log Xvfb :1 -screen 0 1024x768x16`
+`./run.sh > run.log`
 
 https://github.com/xebia/Xebium/releases/tag/xebium-0.10
 
