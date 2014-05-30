@@ -36,11 +36,11 @@ Por favor, esteja ciente de que Xebium tem dependências fixas em versões espec
 
 `wget http://ftp.unicamp.br/pub/apache/maven/maven-3/3.2.1/binaries/apache-maven-3.2.1-bin.tar.gz`
 
-`tar -vzxf apache-maven-3.1.0-bin.tar.gz`
+`tar -vzxf apache-maven-3.2.1-bin.tar.gz`
 
-`mv apache-maven-3.1.0 /usr/local/`
+`mv apache-maven-3.2.1 /usr/local/`
 
-`export  PATH=/usr/local/apache-maven-3.1.0/bin/:$PATH`
+`export  PATH=/usr/local/apache-maven-3.2.1/bin/:$PATH`
 
 
 ###  Verificando versão do maven
