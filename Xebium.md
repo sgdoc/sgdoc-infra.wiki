@@ -50,7 +50,7 @@ Por favor, esteja ciente de que Xebium tem dependências fixas em versões espec
 
 cd Xebium
 
-`mvn -Pfitnesse test nohup ./run.sh > run.log Xvfb :1 -screen 0 1024x768x16 -nolisten inet6  export DISPLAY=localhost:1.0`
+`export DISPLAY=:1 && nohup ./run.sh > run.log Xvfb :1 -screen 0 1024x768x16`
 
 https://github.com/xebia/Xebium/releases/tag/xebium-0.10
 
