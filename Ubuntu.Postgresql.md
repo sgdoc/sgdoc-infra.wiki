@@ -3,7 +3,7 @@
 
 ## Pré-requisitos
 
-* Sistema Operacional Linux CentOs já Instalado
+* Sistema Operacional Linux Ubunto já Instalado
 * Acesso a internet 
 
 ## Instalação do banco de dados Postgresql
@@ -18,7 +18,7 @@
 ## Instalação das dependências acima, basta utilizar o comando a seguir:
 
 <pre>
-# yum install zlib-devel gcc readline-devel
+#   sudo aptitude install libghc-zlib-dev  gcc libreadline-dev
 </pre>
 
 > > Obs.: Para quem não está habituado com o linux o sinal # representa que o comando deve ser executado com o usuário "root", ou com algum usuário que tenha condições de executá-lo com privilégios de "root". O usuário "root" é o "super usuário" do sistema. Como o nome sugere, este usuário tem permissão para fazer qualquer coisa na máquina.
