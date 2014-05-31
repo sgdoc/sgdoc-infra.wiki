@@ -1,4 +1,4 @@
-* [[Postgresql]]
-* [[Zend-server]]
-* [[ImageMagick]]
-* [[Xebium]]
+* [[ubuntu.Postgresql]]
+* [[ubuntu.Zend-server]]
+* [[ubuntu.ImageMagick]]
+* [[ubuntu.Xebium]]
