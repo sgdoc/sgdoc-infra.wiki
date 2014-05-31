@@ -3,7 +3,7 @@
 
 ## Pré-requisitos
 
-* Sistema Operacional Linux Ubunto já Instalado
+* Sistema Operacional Linux Ubuntu já Instalado
 * Acesso a internet 
 
 ## Instalação do banco de dados Postgresql
@@ -38,7 +38,7 @@
 > * Para criar esta estrutura basta executar:
 
 <pre>
-# mkdir /usr/local/pgsql /usr/local/pgsql/data /usr/local/pgsql/install
+# sudo mkdir /usr/local/pgsql /usr/local/pgsql/data /usr/local/pgsql/install
 </pre>
 
 > * O comando "mkdir" irá criar as pastas que estão separadas por espaço.
@@ -60,7 +60,7 @@ O comando acima irá iniciar o download do código fonte do PostgreSQL.
 ### Após a conclusão deveremos utilizar o comando tar:
 
 <pre>
-# tar -xjvf postgresql-9.2.4.tar.bz2
+# sudo tar -xjvf postgresql-9.2.4.tar.bz2
 
 </pre>
 
