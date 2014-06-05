@@ -6,3 +6,7 @@
 
 * ` bundle install --without development test`
 
+## Criação do banco de dados
+
+
+
