@@ -28,7 +28,7 @@ Por favor, esteja ciente de que Xebium tem dependências fixas em versões espec
 `rpm -Uvh msttcore-fonts-2.0-3.noarch.rpm`
 
 ### Xorg-x11 
-`yum install xorg-x11-fonts-base xorg-x11-fonts-misc xorg-x11-font-utils xorg-x11-fonts-Type1 xorg-x11-apps xorg-x11-fonts-100dpi.noarch xorg-x11-fonts-75dpi.noarch xorg-x11-fonts-cyrillic.noarch   xorg-x11-server-Xvfb gtk2-engines-devel`
+`yum install Xorg xorg-x11-fonts-base xorg-x11-fonts-misc xorg-x11-font-utils xorg-x11-fonts-Type1 xorg-x11-apps xorg-x11-fonts-100dpi.noarch xorg-x11-fonts-75dpi.noarch xorg-x11-fonts-cyrillic.noarch   xorg-x11-server-Xvfb gtk2-engines-devel`
 
 ## maven 3.1.0 
 
