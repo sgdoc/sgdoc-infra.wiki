@@ -129,6 +129,7 @@ exit
 cd /usr/local/pgsql/install/postgresql-9.2.4/contrib/start-scripts/ 
 cp linux /etc/init.d/postgresql
 cd /etc/init.d/ 
+chmod a+x postgresql
 ./postgresql start
 </pre>
 
