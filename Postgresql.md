@@ -126,11 +126,11 @@ exit
 > Realizamos a copia do script de iniciação automatica para o diretorio init.d. Esta operação devera ser realizada como usuário root.
 
 <pre>
-cd /usr/local/pgsql/install/postgresql-9.2.4/contrib/start-scripts/ 
-cp linux /etc/init.d/postgresql
-cd /etc/init.d/ 
-chmod a+x postgresql
-./postgresql start
+# cd /usr/local/pgsql/install/postgresql-9.2.4/contrib/start-scripts/ 
+# cp linux /etc/init.d/postgresql
+# cd /etc/init.d/ 
+# chmod a+x postgresql
+# ./postgresql start
 </pre>
 
 ### Copia arquivo de inicialização para a pasta /etc/init.d com o nome de postgresql.
@@ -138,7 +138,9 @@ chmod a+x postgresql
 ### Depois é só avisar para o sistema que existe um novo serviço:
 
 <pre>
-#update-rc.d -f postgresql defaults
+# update-rc.d -f postgresql defaults
+ou
+# chkconfig postgresql on
 </pre>
  
 Link da Licença Júridica Creative Commons
