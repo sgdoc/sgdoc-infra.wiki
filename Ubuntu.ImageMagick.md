@@ -7,7 +7,7 @@
 
 ###  Instalação dos pacotes requerido:
 
-  `  aptitude install libxml2-dev libwmf-dev graphviz-dev libpng++-dev libpng-dev libjpeg-dev  libtiff-dev libfreetype6-dev ghostscript bzip2  libgd-dev  libghc-gd-dev liblcms-dev re2c`
+  `  aptitude install libxml2-dev libwmf-dev graphviz-dev libpng++-dev libpng-dev libjpeg-dev  libtiff-dev libfreetype6-dev ghostscript bzip2  libgd-dev  libghc-gd-dev liblcms-dev re2c autoconf`
 
 ### Remova versão anterior do ImageMagick
 
