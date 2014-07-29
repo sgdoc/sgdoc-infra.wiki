@@ -20,6 +20,7 @@
 ### Descompactar
 
    ` tar -zxvf  ImageMagick-6.8.7-10.tar.gz`
+
     `cd ImageMagick-6.8.7-10 `
 
 ### Inicie a configuração automática
@@ -126,10 +127,15 @@ make install
 * * Saída do comando
 
 ` 6.8.7 Q16`
+
 `~~fopenmp ~~DMAGICKCORE_HDRI_ENABLE=0~~DMAGICKCORE_QUANTUM_DEPTH=16`
+
 `~~I/usr/local/include/ImageMagick-6`
+
 `~~fopenmp ~~DMAGICKCORE_HDRI_ENABLE=0~~DMAGICKCORE_QUANTUM_DEPTH=16`
+
 `~~I/usr/local/include/ImageMagick-6`
+
 `~~L/usr/local/lib ~~lMagickWand-6.Q16~~lMagickCore-6.Q16`
 
 ***
@@ -139,12 +145,14 @@ make install
 ### Download e instalação.
 
 `wget http://www.magickwand.org/download/php/MagickWandForPHP-1.0.9-2.tar.gz`
+
 `tar -zxvf  MagickWandForPHP-1.0.9-2.tar.gz`
-`mv MagickWandForPHP-1.0.9 /usr/local/zend/share/php-source/ext/magickwand`
+
+`mv MagickWandForPHP-1.0.9 /usr/local/zend/share/php-source/php-5.3.28/ext/magickwand`
 
 ### Entrar no diretório de instalação do magickwand.
 
-   ` cd /usr/local/zend/share/php-source/ext/magickwand`
+   ` cd /usr/local/zend/share/php-source/php-5.3.28/ext/magickwand`
 
 ### phpize:
 
@@ -159,7 +167,9 @@ make install
 ### Compilar a extensão magickwand no php
 
     `./configure -with-php-config=/usr/local/zend/bin/php-config `
+
     `make `
+
     `make install`
 
 * Saída
