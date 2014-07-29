@@ -121,7 +121,7 @@ make install
 
 * Comando:
 
-`MagickWand-config —version —cflags —cppflags —ldflags`
+`MagickWand-config --version --cflags --cppflags --ldflags`
 
 * * Saída do comando
 
