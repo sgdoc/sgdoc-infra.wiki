@@ -56,3 +56,16 @@ To install:
 
     To access the Zend  Server UI, open your browser at: https://<Server_IP>:10082/ZendServer (secure), or http://<Server_IP>:10081/ZendServer.
 
+# Pós instalação
+  
+  Adicionar diretório de instalação no PATH:
+  - Editar o arquivo ~/.bashrc adicionando:
+    PATH=$PATH:<install_path>/bin
+    LD_LIBRARY_PATH=$LD_LIBRARY_PATH:<install_path>/lib
+
+  - Salve o arquivo;
+  - Execute o seguinte comando para atualizar:
+    source ~/.bashrc
+
+  Adicionar a mesma configuração acima no arquivo /etc/profile e executar o seguinte comando para atualização do profile:
+    source /etc/profile
