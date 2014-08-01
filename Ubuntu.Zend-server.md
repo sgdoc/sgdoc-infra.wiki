@@ -1,0 +1,12 @@
+# Zend Server 7.0
+
+## Pré-requisitos
+ * ACESSO ao usuário root
+ * ubuntu
+
+gedit /etc/apt/sources.list 
+
+deb http://repos.zend.com/zend-server/7.0/deb server non-free
+deb http://repos.zend.com/zend-server/7.0/deb_apache2.4 server non-free
+
+wget http://repos.zend.com/zend.key -O- |apt-key add -
