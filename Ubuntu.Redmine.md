@@ -4,6 +4,10 @@
 
 * `gem install bundler`
 
+### Caso necessite de autenticação de proxy
+
+* `gem install --http-proxy http://user:password@domain:port bundler`
+
 * ` bundle install --without development test`
 
 ## Criação do banco de dados
