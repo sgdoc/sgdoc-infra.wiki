@@ -6,7 +6,16 @@
 * Sistema Operacional Linux Ubuntu já Instalado
 * Acesso a internet 
 
-## Instalação do banco de dados Postgresql
+## Instalação do banco de dados Postgresql pode ser realizada de duas forma:
+
+### Através do repositório (Disponível no ubuntu 14)
+
+`sudo aptitude install postgresql-client-9.3 postgresql-9.3 postgresql-9.3-postgis-2.1 postgresql-9.3-postgis-scripts`
+
+***
+ou
+***
+### Instalando atraves da compitalação do codigo fonte
 
 ## Instalando as dependências
 
