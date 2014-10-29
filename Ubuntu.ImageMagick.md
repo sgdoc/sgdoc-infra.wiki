@@ -156,7 +156,7 @@ make install
 
 ### phpize:
 
-    `/usr/local/zend/bin/phpize`
+   `/usr/local/zend/bin/phpize`
 
 * Saída:
 `Configuring for:`
@@ -166,9 +166,9 @@ make install
 
 ### Compilar a extensão magickwand no php
 
-    `./configure -with-php-config=/usr/local/zend/bin/php-config `
+    `./configure -with-php-config=/usr/local/zend/bin/php-config`
 
-    `make `
+    `make`
 
     `make install`
 
