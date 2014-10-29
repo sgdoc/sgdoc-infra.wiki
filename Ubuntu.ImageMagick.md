@@ -1,7 +1,6 @@
 # ImageMagick 6.8.7-10
 
 ## Pré-requisitos
- * ZEND-SERVER INSTALDAO
  * ACESSO ao usuário root
  * ubuntu
 
