@@ -16,6 +16,6 @@
 
 `aptitude install php-5.4-source-zend-server zend-server-php-5.4 php-5.4-extra-extensions-zend-server`
 
-https://<Server_IP>:10082/ZendServer 
+`https://<Server_IP>:10082/ZendServer `
 
 
