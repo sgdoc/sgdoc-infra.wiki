@@ -15,7 +15,7 @@
 ***
 ou
 ***
-### Instalando atraves da compitalação do codigo fonte
+### Instalando através da compitalação do codigo fonte
 
 ## Instalando as dependências
 
