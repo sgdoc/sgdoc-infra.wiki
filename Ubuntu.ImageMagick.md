@@ -148,11 +148,11 @@ make install
 
 `tar -zxvf  MagickWandForPHP-1.0.9-2.tar.gz`
 
-`mv MagickWandForPHP-1.0.9 /usr/local/zend/share/php-source/php-5.3.28/ext/magickwand`
+`mv MagickWandForPHP-1.0.9 /usr/local/zend/share/php-source/php-5.4.29/ext/magickwand`
 
 ### Entrar no diretório de instalação do magickwand.
 
-   ` cd /usr/local/zend/share/php-source/php-5.3.28/ext/magickwand`
+   ` cd /usr/local/zend/share/php-source/php-5.4.29/ext/magickwand`
 
 ### phpize:
 
