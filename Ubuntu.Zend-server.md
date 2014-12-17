@@ -19,3 +19,6 @@
 `https://<Server_IP>:10081/ZendServer `
 
 
+para instalar o zend-server ce : http://files.zend.com/help/Zend-Server-5.6-Community-Edition/zend-server-community-edition.htm#deb_installation.htm
+
+
