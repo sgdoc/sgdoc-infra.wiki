@@ -102,8 +102,7 @@ NETWORKING=yes
  yum install mod\_ssl
 
 15.6 Gere o certificado
- openssl req ~~x509~~nodes ~~days 365~~newkey rsa:2048 ~~keyout
-/etc/pki/tls/private/localhost.key~~out /etc/pki/tls/localhost.crt
+openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/pki/tls/private/localhost.key -out /etc/pki/tls/localhost.crt
 
 Link da Licença Júridica Creative Commons
  http://creativecommons.org/licenses/by-sa/2.5/br/legalcode
