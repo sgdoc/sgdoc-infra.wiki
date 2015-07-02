@@ -14,11 +14,11 @@
 
 ### Download do código fonte
 
-   ` wget http://sourceforge.net/projects/imagemagick/files/old-sources/6.x/6.8/ImageMagick-6.8.7-10.tar.gz/download`
+   ` wget http://sourceforge.net/projects/imagemagick/files/old-sources/6.x/6.8/ImageMagick-6.8.7-10.tar.gz
 
 ### Descompactar
 
-   ` tar -zxvf  /root/ImageMagick-6.8.7-10.tar.gz`
+   ` tar -zxvf  ImageMagick-6.8.7-10.tar.gz`
     `cd ImageMagick-6.8.7-10 `
 
 ### Inicie a configuração automática
